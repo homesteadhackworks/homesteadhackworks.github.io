@@ -1,0 +1,45 @@
+/* VOICE: friendly workshop, plain-spoken engineer
+   IDEA: a circuit board laid over the homestead, like the logo and thumbnails
+   PICTURE: the full logo, lit on a dark circuit field; Sparky in a hard hat on Games
+   COLOUR and TYPE: brand dark #14181C, gold #F2C200, cream #EFE6D0, label green #1F8A70; Alfa Slab One + system sans
+   LAYOUT: sticky top bar, centred hero, video cards, topic strip, contact band, footer */
+@font-face{font-family:"Alfa Slab One";src:url(assets/AlfaSlabOne-latin.woff2) format("woff2");font-display:swap}
+:root{color-scheme:dark;--bg:#14181C;--bg2:#1B2127;--panel:#20272E;--line:#2E3740;--ink:#EFE6D0;--muted:#B9B2A2;--gold:#F2C200;--green:#1F8A70;--teal:#9FD8C4}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:80px;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Inter,"Segoe UI",system-ui,-apple-system,Roboto,sans-serif;overflow-x:clip}
+a{color:var(--gold)}
+img{max-width:100%;display:block}
+h1,h2,h3{font-family:"Alfa Slab One",Rockwell,"Roboto Slab",Georgia,serif;font-weight:400;line-height:1.08;margin:0 0 .4em;text-wrap:balance}
+h2{font-size:clamp(28px,4vw,40px)}
+.wrap{max-width:1180px;margin:0 auto;padding:0 max(5vw,18px)}
+.band{padding:clamp(40px,6vw,80px) 0}
+.btn{display:inline-flex;align-items:center;gap:10px;min-height:48px;padding:12px 22px;border-radius:999px;font-weight:700;text-decoration:none;border:2px solid var(--gold);transition:transform .15s}
+.btn:hover{transform:translateY(-2px)}
+.btn:focus-visible,a:focus-visible{outline:3px solid var(--teal);outline-offset:3px}
+.btn.gold{background:var(--gold);color:#14181C}
+.btn.ghost{color:var(--ink);background:transparent;border-color:var(--line)}
+.btn svg{width:22px;height:22px;flex:none}
+/* circuit texture */
+.circuit{background-color:var(--bg);background-image:
+ radial-gradient(circle at 20px 20px,rgba(242,194,0,.18) 3px,transparent 4px),
+ linear-gradient(90deg,transparent 19px,rgba(159,216,196,.07) 19px,rgba(159,216,196,.07) 21px,transparent 21px),
+ linear-gradient(transparent 59px,rgba(159,216,196,.07) 59px,rgba(159,216,196,.07) 61px,transparent 61px);
+ background-size:120px 120px,120px 120px,120px 120px}
+/* top bar */
+.top{position:sticky;top:0;z-index:10;background:rgba(20,24,28,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.top .wrap{display:flex;align-items:center;gap:16px;min-height:68px;flex-wrap:wrap;padding-block:8px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--ink);margin-right:auto}
+.brand img{width:46px;height:46px}
+.brand span{font-family:"Alfa Slab One",Rockwell,Georgia,serif;font-size:19px;line-height:1.05}
+.brand b{color:var(--gold);font-weight:400}
+.nav{display:flex;gap:6px;flex-wrap:wrap;align-items:center}
+.nav a{color:var(--ink);text-decoration:none;padding:10px 12px;border-radius:8px;font-weight:600;font-size:15px}
+.nav a:hover,.nav a[aria-current]{color:var(--gold)}
+.nav .btn{padding:8px 16px;min-height:40px;font-size:15px}
+/* footer */
+.foot{border-top:1px solid var(--line);padding:28px 0;color:var(--muted);font-size:14px}
+.foot .wrap{display:flex;gap:16px;flex-wrap:wrap;justify-content:space-between;align-items:center}
+.foot a{color:var(--muted)}
+@media (max-width:600px){.brand span{font-size:16px}.nav a{padding:8px 9px}.nav .btn{display:none}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}

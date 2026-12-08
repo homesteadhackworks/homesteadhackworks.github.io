@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Games | Homestead Hackworks</title>
+<meta name="claude:search" content="Games page for Homestead Hackworks, currently under construction. Professor Sparky, a robot hen in an orange hard hat, safety vest and work boots, stands behind caution tape and says something is hatching in the workshop. Visitors can subscribe on YouTube to hear when it is ready.">
+<meta name="description" content="Homestead Hackworks games: under construction. Check back soon.">
+<link rel="icon" href="assets/favicon.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a class="brand" href="index.html"><img src="assets/hh-badge.png" alt="" width="46" height="46"><span>Homestead<br><b>Hackworks</b></span></a>
+  <nav class="nav" aria-label="Main">
+    <a href="index.html#videos">Videos</a><a href="index.html#builds">Builds</a><a href="index.html#contact">Contact</a><a href="games.html" aria-current="page">Games</a>
+    <a class="btn gold" href="https://www.youtube.com/channel/UCDYnwiXsznCEUa3cFUeaXxw?sub_confirmation=1">Subscribe</a>
+  </nav>
+</div></header>
+
+<style>
+.tape{height:34px;background:repeating-linear-gradient(-45deg,#F2C200 0 26px,#14181C 26px 52px);box-shadow:0 4px 12px rgba(0,0,0,.45)}
+.tape.t1{transform:rotate(-1.2deg) scaleX(1.04)}
+.tape.t2{transform:rotate(1deg) scaleX(1.04)}
+.site{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(20px,4vw,56px);align-items:center;padding-block:clamp(28px,5vw,64px)}
+.sparky{position:relative;justify-self:center;width:min(420px,80vw)}
+.sparky img{width:100%;height:auto;filter:drop-shadow(0 20px 26px rgba(0,0,0,.6))}
+.sparky::after{content:"";position:absolute;left:12%;right:12%;bottom:-10px;height:22px;border-radius:50%;background:radial-gradient(rgba(0,0,0,.55),transparent 70%)}
+.cone{position:absolute;bottom:-4px;width:58px}
+.bubble{position:relative;background:var(--ink);color:#14181C;border-radius:18px;padding:16px 20px;font-weight:700;font-size:18px;line-height:1.4;max-width:420px;margin-bottom:22px}
+.bubble::after{content:"";position:absolute;left:-14px;top:30px;border:14px solid transparent;border-right-color:var(--ink);border-left:0}
+.sign h1{font-size:clamp(38px,6vw,64px);color:var(--gold);margin-bottom:.25em}
+.sign p{color:var(--muted);max-width:520px;margin:0 0 22px}
+.sign small{display:block;margin-top:14px;color:var(--muted);font-size:14px}
+@media (max-width:760px){.site{grid-template-columns:1fr;text-align:left}.bubble::after{left:40px;top:-14px;border:14px solid transparent;border-bottom-color:var(--ink);border-top:0}}
+@keyframes bob{0%,100%{transform:translateY(0) rotate(0)}50%{transform:translateY(-6px) rotate(-1.5deg)}}
+.sparky img{animation:bob 3.2s ease-in-out infinite;transform-origin:50% 100%}
+</style>
+<main class="circuit">
+  <div class="tape t1" aria-hidden="true"></div>
+  <div class="wrap site">
+    <div class="sparky">
+      <img src="assets/sparky-construction.webp" alt="Professor Sparky, a silver-laced robot hen with an antenna, wearing an orange hard hat, an orange safety vest and work boots" width="595" height="760">
+      <svg class="cone" style="left:-6%" viewBox="0 0 40 48" aria-hidden="true"><path d="M16 4h8l12 38H4Z" fill="#FF7A1A"/><path d="M12 18h16l3 10H9Z" fill="#EFE6D0"/><rect x="0" y="42" width="40" height="6" rx="2" fill="#C85A10"/></svg>
+      <svg class="cone" style="right:-4%" viewBox="0 0 40 48" aria-hidden="true"><path d="M16 4h8l12 38H4Z" fill="#FF7A1A"/><path d="M12 18h16l3 10H9Z" fill="#EFE6D0"/><rect x="0" y="42" width="40" height="6" rx="2" fill="#C85A10"/></svg>
+    </div>
+    <div class="sign">
+      <div class="bubble">Hard hats on, please. Something's hatching in the workshop.</div>
+      <h1>Games: under construction</h1>
+      <p>Professor Sparky is supervising the build. Check back soon, or subscribe on YouTube to hear about it first.</p>
+      <a class="btn gold" href="https://www.youtube.com/channel/UCDYnwiXsznCEUa3cFUeaXxw?sub_confirmation=1"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M23 7.2a3 3 0 0 0-2.1-2.1C19 4.6 12 4.6 12 4.6s-7 0-8.9.5A3 3 0 0 0 1 7.2 31 31 0 0 0 .5 12a31 31 0 0 0 .5 4.8 3 3 0 0 0 2.1 2.1c1.9.5 8.9.5 8.9.5s7 0 8.9-.5a3 3 0 0 0 2.1-2.1 31 31 0 0 0 .5-4.8 31 31 0 0 0-.5-4.8ZM9.7 15.1V8.9l5.8 3.1-5.8 3.1Z"/></svg>Subscribe on YouTube</a>
+      <small>Questions? <a href="mailto:HomesteadHackworks@gmail.com">HomesteadHackworks@gmail.com</a></small>
+    </div>
+  </div>
+  <div class="tape t2" aria-hidden="true"></div>
+  <div style="height:clamp(24px,4vw,48px)"></div>
+</main>
+
+<footer class="foot"><div class="wrap">
+  <span>&copy; 2026 Homestead Hackworks LLC</span>
+  <span><a href="https://www.youtube.com/channel/UCDYnwiXsznCEUa3cFUeaXxw">YouTube</a> &middot; <a href="index.html">Home</a></span>
+</div></footer>
+</body>
+</html>
